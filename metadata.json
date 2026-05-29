@@ -1,0 +1,6 @@
+{
+  "name": "Muktii",
+  "description": "A beautiful, premium minimalist quit-smoking tracker to liberate yourself from nicotine, designed with dynamic recovery milestones and craving logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
